@@ -1,12 +1,12 @@
-# COSC Sensor Research Site
+# PiToTheFace Site
 
-Static project website for the COSC sensor research project.
+Static project website for the PiToTheFace sensor research project.
 
 ## Pages
 
 - `index.html` - home page and introduction
 - `readings.html` - links to the Raspberry Pi real-time reading service
-- `documents.html` - project documents and weekly reports
+- `documents.html` - research project, final report, phase 1 presentation, and weekly reports
 
 ## AWS Amplify Hosting
 
