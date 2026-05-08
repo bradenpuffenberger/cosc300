@@ -1,0 +1,12 @@
+Summary of tasks accomplished in this week
+Installed Pi OS
+Each team member's contribution for tasks completed
+Everyone helped equally with the process in our meeting
+Summary of unfinished tasks and reasoning
+We haven't connected the sensor or ran sample code because it took us 2 hours during our meeting to get piOS working.
+Tasks for the coming week
+Run sample code, connect sensors
+Copy or link of the materials you reviewed this week if there is any
+Include your team name, and members' names 
+PiToTheFace
+Braden Issac Issac Michael

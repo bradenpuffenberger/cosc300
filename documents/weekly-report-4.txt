@@ -1,0 +1,8 @@
+What have your group done this week?
+This week we ran tests on our pi in an attempt to get the temperature sensor to read what we need it to. It did not work and with further testing on an Arduino we determined that it is an issue with the sensor because we could get the ultrasonic sensor working. 
+How does the work distributed among team members?
+I ran tests on the pi, as well as Issac K and Michael. Issac B tested the sensors on the Arduino and discovered that it is a temperature sensor issue and not with our pi.
+What issues your group faced? Technical and/or team work?
+A lot of coding tests to try to get the sensor to display and basically writing all the code for it, just to realize it was broken.
+What is the plan for next week?
+Be able to display what we need with the new sensor to be able to demo to you for full credit on phase 1.

@@ -1,0 +1,11 @@
+What have your group done this week?
+This week we integrated all of our sensors with correct output and made the poster.
+
+How does the work distributed among team members?\
+I did most of the work in the command prompt, Isaac K, and Michael helped with research on specifications and gave me directions, Isaac B worked on setting up the sensors and the poster.
+
+What issues your group faced? Technical and/or team work?
+The sensors weren't giving the correct output for a while.
+
+What is the plan for next week?
+Create a cool interface for sympostium
